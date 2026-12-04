@@ -454,9 +454,9 @@ const server = http.createServer(async (req, res) => {
       return enviarJson(res, 200, rows.map(mapPension));
     }
 
-    if (method === 'POST' && (path.match(/^api\/pensiones\/[^/]+\/qr$/) || path === 'api/pensiones/pagar')) {
+    if (method === 'POST' && (path.match(/^api\/pensiones\/[^/]+\/qr$/) || path === 'api/pensiones/pagar' || path === 'api/pensiones/pago')) {
       const b = await leerBody(req);
-      const pensionId = path === 'api/pensiones/pagar' ? b.pensionId : path.split('/')[2];
+      const pensionId = (path === 'api/pensiones/pagar' || path === 'api/pensiones/pago') ? b.pensionId : path.split('/')[2];
       const resp = await procesarPagoBanco(pensionId);
       return enviarJson(res, 200, resp);
     }
