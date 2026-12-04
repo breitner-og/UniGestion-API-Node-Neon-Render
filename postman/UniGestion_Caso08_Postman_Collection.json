@@ -1,0 +1,115 @@
+{
+  "info": {
+    "name": "UniGestión Perú — Caso 08 (Huancayo)",
+    "_postman_id": "unigestion-peru-caso08-2026",
+    "description": "Colección de pruebas API REST de UniGestión Perú conectada a Neon PostgreSQL e integrada con Banco Andino.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "base_url", "value": "http://localhost:3000" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "1. Healthcheck (API + Neon)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/health"
+      }
+    },
+    {
+      "name": "2. Login Alumno (POST /api/auth/login)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var json = pm.response.json();",
+              "if (json.token) { pm.collectionVariables.set('token', json.token); }",
+              "pm.test('Status 200 OK', function () { pm.response.to.have.status(200); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"correo\": \"alumno@uni.pe\",\n  \"clave\": \"alumno123\"\n}"
+        },
+        "url": "{{base_url}}/api/auth/login"
+      }
+    },
+    {
+      "name": "3. Listar 30 Cursos (GET /api/cursos)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/cursos"
+      }
+    },
+    {
+      "name": "4. Resumen Docente/Admin (GET /api/docente/resumen)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "{{token}}" }],
+        "url": "{{base_url}}/api/docente/resumen"
+      }
+    },
+    {
+      "name": "5. Resumen Apoderado RN-06 (GET /api/apoderado/u3/resumen)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "{{token}}" }],
+        "url": "{{base_url}}/api/apoderado/u3/resumen"
+      }
+    },
+    {
+      "name": "6. Generar QR Rotativo 30s (GET /api/sesiones/qr-actual)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/sesiones/qr-actual?sesionId=s_qr_c1"
+      }
+    },
+    {
+      "name": "7. Registrar Asistencia Idempotente (POST /api/asistencias)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"uuidOperacion\": \"postman-demo-uuid-001\",\n  \"sesionId\": \"s_qr_c1\",\n  \"alumnoId\": \"u1\",\n  \"estado\": \"ASISTIO\"\n}"
+        },
+        "url": "{{base_url}}/api/asistencias"
+      }
+    },
+    {
+      "name": "8. Actualizar Notas C1/EP/C2/EF (PUT /api/matriculas/m1/notas)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"notaC1\": 16.0,\n  \"notaEP\": 17.0,\n  \"notaC2\": 16.0,\n  \"notaEF\": 17.0\n}"
+        },
+        "url": "{{base_url}}/api/matriculas/m1/notas"
+      }
+    },
+    {
+      "name": "9. Pagar Pensión QR Banco Andino (POST /api/pensiones/p3/qr)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Authorization", "value": "{{token}}" }],
+        "url": "{{base_url}}/api/pensiones/p3/qr"
+      }
+    },
+    {
+      "name": "10. Alerta Temprana ML-01 (GET /api/ml/riesgo)",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/api/ml/riesgo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+﻿id,alumnoId,cursoId,nota,estado,alumnoNombre,notaC1,notaEP,notaC2,notaEF
+m1,u1,c1,16.6,MATRICULADO,Mateo Quispe Vargas,16,17,16,17
+m8,u6,c1,10.6,MATRICULADO,Diego Huamán Flores,11,10,11,10.5
+m6,u5,c12,17,MATRICULADO,Lucía Quispe Vargas,17,17,17,
+m7,u5,c19,13.5,MATRICULADO,Lucía Quispe Vargas,13,14,13,
+m2,u1,c2,14.3,MATRICULADO,Mateo Quispe Vargas,14,15,13,14.7
+m9,u6,c2,8.9,MATRICULADO,Diego Huamán Flores,9,8.5,9,9.1
+m3,u1,c3,11.4,MATRICULADO,Mateo Quispe Vargas,11,12,10.5,11.7
+m4,u1,c4,17.5,MATRICULADO,Mateo Quispe Vargas,17,18,17,17.7
+m5,u1,c5,15.2,MATRICULADO,Mateo Quispe Vargas,15,15,16,15

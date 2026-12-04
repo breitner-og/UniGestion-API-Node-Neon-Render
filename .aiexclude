@@ -1,0 +1,19 @@
+# .aiexclude (lo que el agente de IA NO puede leer)
+
+# firma de la app
+*.jks
+*.keystore
+keystore.properties
+
+# rutas y claves locales
+local.properties
+.env
+backend_unigestion/.env
+secrets.properties
+
+# credenciales de servicios
+google-services.json
+
+# builds firmados
+app/release/
+*/release/

@@ -1,0 +1,12 @@
+{
+  "name": "backend-unigestion-peru",
+  "version": "1.0.0",
+  "description": "API REST Central de UniGestión Perú (Caso 08 - Educación Superior, Huancayo) e Integración con Core Bancario Banco Andino",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_api.js"
+  },
+  "author": "Breitner Ortiz",
+  "license": "MIT"
+}

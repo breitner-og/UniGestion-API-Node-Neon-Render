@@ -1,0 +1,31 @@
+﻿id,nombre,facultad,ciclo,modalidad,cupoMaximo,matriculados,docente,aula,horario,creditos
+c1,Desarrollo de Aplicaciones Móviles,Ingeniería,1,Presencial,30,20,Ing. Carlos Mendoza,Lab 402 - Pab. A,Lun/Mié 08:00-10:00,4
+c10,Marketing Digital,Humanidades,10,Virtual,39,20,Dr. Roberto Huamán,Lab IA 201 - Pab. C,Lun/Jue 16:00-18:00,4
+c11,Finanzas Corporativas,Ingeniería,1,Presencial,30,21,Ing. Patricia Quispe,Aula 504 - Pab. A,Mar/Vie 08:00-10:00,4
+c12,Administración de Empresas,Ciencias Empresariales,2,Virtual,31,22,Mg. Jorge Salazar,Aula 201 - Pab. D,Sáb 09:00-13:00,3
+c13,Derecho Constitucional,Derecho,3,Presencial,32,23,Ing. Carlos Mendoza,Lab 402 - Pab. A,Lun/Mié 08:00-10:00,4
+c14,Derecho Penal,Salud,4,Virtual,33,24,Dra. Elena Soto,Aula 305 - Pab. B,Mar/Jue 10:00-12:00,4
+c15,Derecho Civil,Humanidades,5,Presencial,34,25,Mg. Luis Paredes,Lab BD 204 - Pab. A,Mié/Vie 14:00-16:00,3
+c16,Anatomía Humana,Ingeniería,6,Virtual,35,26,Dr. Roberto Huamán,Lab IA 201 - Pab. C,Lun/Jue 16:00-18:00,4
+c17,Fisiología,Ciencias Empresariales,7,Presencial,36,27,Ing. Patricia Quispe,Aula 504 - Pab. A,Mar/Vie 08:00-10:00,4
+c18,Farmacología,Derecho,8,Virtual,37,28,Mg. Jorge Salazar,Aula 201 - Pab. D,Sáb 09:00-13:00,3
+c19,Psicología General,Salud,9,Presencial,38,20,Ing. Carlos Mendoza,Lab 402 - Pab. A,Lun/Mié 08:00-10:00,4
+c2,Arquitectura de Software,Ciencias Empresariales,2,Virtual,31,21,Dra. Elena Soto,Aula 305 - Pab. B,Mar/Jue 10:00-12:00,4
+c20,Sociología,Humanidades,10,Virtual,39,21,Dra. Elena Soto,Aula 305 - Pab. B,Mar/Jue 10:00-12:00,4
+c21,Filosofía del Derecho,Ingeniería,1,Presencial,30,22,Mg. Luis Paredes,Lab BD 204 - Pab. A,Mié/Vie 14:00-16:00,3
+c22,Estructura de Datos,Ciencias Empresariales,2,Virtual,31,23,Dr. Roberto Huamán,Lab IA 201 - Pab. C,Lun/Jue 16:00-18:00,4
+c23,Algoritmos y Programación,Derecho,3,Presencial,32,24,Ing. Patricia Quispe,Aula 504 - Pab. A,Mar/Vie 08:00-10:00,4
+c24,Cálculo Multivariable,Salud,4,Virtual,33,25,Mg. Jorge Salazar,Aula 201 - Pab. D,Sáb 09:00-13:00,3
+c25,Física General,Humanidades,5,Presencial,34,26,Ing. Carlos Mendoza,Lab 402 - Pab. A,Lun/Mié 08:00-10:00,4
+c26,Química Orgánica,Ingeniería,6,Virtual,35,27,Dra. Elena Soto,Aula 305 - Pab. B,Mar/Jue 10:00-12:00,4
+c27,Estadística Aplicada,Ciencias Empresariales,7,Presencial,36,28,Mg. Luis Paredes,Lab BD 204 - Pab. A,Mié/Vie 14:00-16:00,3
+c28,Economía General,Derecho,8,Virtual,37,20,Dr. Roberto Huamán,Lab IA 201 - Pab. C,Lun/Jue 16:00-18:00,4
+c29,Liderazgo y Ética,Salud,9,Presencial,38,21,Ing. Patricia Quispe,Aula 504 - Pab. A,Mar/Vie 08:00-10:00,4
+c3,Base de Datos Avanzada,Derecho,3,Presencial,32,22,Mg. Luis Paredes,Lab BD 204 - Pab. A,Mié/Vie 14:00-16:00,3
+c30,Comunicación Efectiva,Humanidades,10,Virtual,39,22,Mg. Jorge Salazar,Aula 201 - Pab. D,Sáb 09:00-13:00,3
+c4,Inteligencia Artificial,Salud,4,Virtual,33,23,Dr. Roberto Huamán,Lab IA 201 - Pab. C,Lun/Jue 16:00-18:00,4
+c5,Ciberseguridad,Humanidades,5,Presencial,34,24,Ing. Patricia Quispe,Aula 504 - Pab. A,Mar/Vie 08:00-10:00,4
+c6,Sistemas Operativos,Ingeniería,6,Virtual,35,25,Mg. Jorge Salazar,Aula 201 - Pab. D,Sáb 09:00-13:00,3
+c7,Redes de Computadoras,Ciencias Empresariales,7,Presencial,36,26,Ing. Carlos Mendoza,Lab 402 - Pab. A,Lun/Mié 08:00-10:00,4
+c8,Gestión de Proyectos de TI,Derecho,8,Virtual,37,27,Dra. Elena Soto,Aula 305 - Pab. B,Mar/Jue 10:00-12:00,4
+c9,Contabilidad Financiera,Salud,9,Presencial,38,28,Mg. Luis Paredes,Lab BD 204 - Pab. A,Mié/Vie 14:00-16:00,3

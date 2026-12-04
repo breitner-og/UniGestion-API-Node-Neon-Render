@@ -1,0 +1,58 @@
+// ============================================================================
+// UniGestión Perú — Caso 08 (Huancayo) · Medidas DAX Verificadas a Mano
+// Modelo Semántico Estrella: fact_asistencia, fact_nota, fact_pension,
+// dim_curso, dim_fecha, pronostico_riesgo_ml
+// ============================================================================
+
+// 1. Total de Registros de Asistencia y Faltas
+Total Registros Asistencia =
+COUNTROWS(fact_asistencia)
+
+Total Faltas =
+CALCULATE(
+    COUNTROWS(fact_asistencia),
+    fact_asistencia[estado] = "FALTA"
+)
+
+// 2. Porcentaje de Inasistencia (%) · RN-01
+% Inasistencia =
+DIVIDE([Total Faltas], [Total Registros Asistencia], 0)
+
+// 3. Promedio Final Ponderado (20% C1 + 25% EP + 20% C2 + 35% EF)
+Promedio General =
+AVERAGE(fact_nota[nota])
+
+// 4. Alumnos en Riesgo Alto (ML-01 >= 60%)
+Alumnos Riesgo Alto ML01 =
+CALCULATE(
+    DISTINCTCOUNT(pronostico_riesgo_ml[alumnoId]),
+    pronostico_riesgo_ml[riesgo_probabilidad] >= 0.60
+)
+
+// 5. Recaudación de Pensiones y % al Día (Banco Andino)
+Recaudacion Pensiones Pagadas =
+CALCULATE(
+    SUM(fact_pension[monto]),
+    fact_pension[estado] = "PAGADA"
+)
+
+% Pensiones al Dia =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_pension), fact_pension[estado] = "PAGADA"),
+    COUNTROWS(fact_pension),
+    0
+)
+
+// 6. Variación % de Asistencia vs Semana Anterior (DATEADD + DIVIDE)
+Asistencias Semana Anterior =
+CALCULATE(
+    [Total Registros Asistencia],
+    DATEADD(dim_fecha[fecha], -7, DAY)
+)
+
+Variacion % Semana =
+DIVIDE(
+    [Total Registros Asistencia] - [Asistencias Semana Anterior],
+    [Asistencias Semana Anterior],
+    0
+)
